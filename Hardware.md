@@ -1,6 +1,6 @@
 #Hardware
 
-![Logger](https://trello-attachments.s3.amazonaws.com/56f53b2c4b7d742a1c611917/1200x2133/115dbdc76a80d1ee3c7f14164a7224c7/IMG-20160406-WA0003.jpeg.jpg)
+![Logger](https://akaflieg-karlsruhe.de/intern/owncloud/index.php/s/0SCkkgOhVlrOLd2)
 
 ###Features
 
