@@ -5,7 +5,7 @@
 ###Features
 
 - 96MHz, 256kByte Flash, 64kByte RAM Mikrocontroller
-- 3 HCLA Differenzdrucksensorn
+- 3 [HCLA Differenzdrucksensoren](http://www.first-sensor.com/cms/upload/datasheets/DS_Standard-HCLA_E_11629.pdf)
 - CANBus
 - SD-Karte
 - Realtimeclock
@@ -18,3 +18,6 @@ Das Brain des AK-X Loggers ist ein [Teensy 3.2](https://www.pjrc.com/teensy/teen
 MK20DX256VLH7 Mikroprozessor. Auf dem Logger werden möglichst viele Pins und Funktionen nach außen gebracht oder genutzt.
 
 ![Teensy_3.2](https://www.pjrc.com/teensy/teensy32_front_small.jpg)
+
+Schaltplan: [AK-Logger.sch](https://github.com/Flydroid/AK-Logger/blob/master/hardware/AK-Logger.sch)
+Layout: [AK-Logger.brd](https://github.com/Flydroid/AK-Logger/blob/master/hardware/AK-Logger.brd)
