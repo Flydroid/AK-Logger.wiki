@@ -1,6 +1,6 @@
 #Hardware
 
-![Logger](https://wiki.akaflieg.uni-karlsruhe.de/wiki/Datei:Platine_AK-Logger.jpg)
+![Logger](https://wiki.akaflieg.uni-karlsruhe.de/w/images/5/59/Platine_AK-Logger.jpg)
 
 ###Features
 
@@ -22,4 +22,4 @@ MK20DX256VLH7 Mikroprozessor. Auf dem Logger werden möglichst viele Pins und Fu
 Schaltplan: [AK-Logger.sch](https://github.com/Flydroid/AK-Logger/blob/master/hardware/AK-Logger.sch)
 Layout: [AK-Logger.brd](https://github.com/Flydroid/AK-Logger/blob/master/hardware/AK-Logger.brd)
 
-![Anschlüsse](https://wiki.akaflieg.uni-karlsruhe.de/wiki/Datei:AK-LoggerAnschl%C3%BCsse.png)
+![Anschlüsse](https://wiki.akaflieg.uni-karlsruhe.de/w/images/a/a4/AK-LoggerAnschl%C3%BCsse.png)
