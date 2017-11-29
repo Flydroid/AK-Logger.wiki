@@ -1,8 +1,6 @@
-#Hardware
-
 ![Logger](https://wiki.akaflieg.uni-karlsruhe.de/w/images/5/59/Platine_AK-Logger.jpg)
 
-###Features
+### Features
 
 - 96MHz, 256kByte Flash, 64kByte RAM Mikrocontroller
 - 3 [HCLA Differenzdrucksensoren](http://www.first-sensor.com/cms/upload/datasheets/DS_Standard-HCLA_E_11629.pdf)
